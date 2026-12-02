@@ -50,9 +50,9 @@
     },
     {
       "name": "neovim",
-      "version": "0.12.6",
-      "url": "https://github.com/s1ghty/fap-registry/releases/download/neovim-0.12.6-linux-x86_64/neovim-0.12.6-linux-x86_64.tar.zst",
-      "sha256": "be383fb55226b8ddf31819c82c3076cbfa93a2fed5fd0d42f93ea2346a69c9c7",
+      "version": "0.12.7",
+      "url": "https://github.com/s1ghty/fap-registry/releases/download/neovim-0.12.7-linux-x86_64/neovim-0.12.7-linux-x86_64.tar.zst",
+      "sha256": "69468e738730b396eceed97c1a41419f34863cf7017071532c239d6e8e44fa60",
       "description": "Hyperextensible Vim-based text editor",
       "bin": [
         "nvim-linux-x86_64/bin/nvim"
