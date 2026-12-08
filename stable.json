@@ -60,9 +60,9 @@
     },
     {
       "name": "firefox",
-      "version": "158.0.1",
-      "url": "https://github.com/s1ghty/fap-registry/releases/download/firefox-158.0.1-linux-x86_64/firefox-158.0.1-linux-x86_64.tar.zst",
-      "sha256": "36c2dbec5920eb87a5e26467c98eed7e882a516712645e64e2a9af3a2a1d9433",
+      "version": "162.0",
+      "url": "https://github.com/s1ghty/fap-registry/releases/download/firefox-162.0-linux-x86_64/firefox-162.0-linux-x86_64.tar.zst",
+      "sha256": "ec94d3f03540f282e01687374f23d61cee37d476f4b9aa6366232950f202fb2f",
       "description": "Fast, private, and safe web browser",
       "bin": [
         "firefox/firefox"
